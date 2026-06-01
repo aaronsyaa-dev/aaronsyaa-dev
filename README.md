@@ -1,16 +1,18 @@
-## Hi there 👋
+# Aaron | AMN DevSec
 
-<!--
-**aaronsyaa-dev/aaronsyaa-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of AMN DevSec | Self-taught Purple Team
 
-Here are some ideas to get you started:
+Currently learning offensive and defensive security through TryHackMe and CTF challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+- Web exploitation
+- Linux
+- Purple Team
+
+## Progress
+- TryHackMe : [Aaronsyy](https://tryhackme.com/p/Aaronsyy)
+- CTF Writeups : [ici](https://github.com/aaronsyaa-dev/CTF-Writeups)
+
+## Currently working on
+- OWASP Top 10
+- Linux Fundamentals
